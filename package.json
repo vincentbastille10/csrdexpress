@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "next": "15.5.19",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  },
+  "name": "csrdexpress",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "preflight": "node scripts/preflight.mjs",
+    "start": "next start"
+  },
+  "version": "0.1.0"
+}
